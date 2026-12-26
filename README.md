@@ -21,7 +21,10 @@
 ### Backend
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-000000?style=for-the-badge&logo=express&logoColor=white)
+![Spring-boot](https://img.shields.io/badge/Spring-boot-000000?style=for-the-badge&logo=express&logoColor=white)
+
 
 ### Databases Technologies 
 ![My_SQL](https://img.shields.io/badge/My_sql-F7DF1E?style=for-the-badge&logo=my_sql&logoColor=blue)
