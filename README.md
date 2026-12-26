@@ -6,8 +6,8 @@ I'm a passionate developer interested in building responsive web applications, R
 
 - 🎓 **B.Tech:** Computer Science & Engineering
 - 🚀 **Completed Project:** GenZ-Mart — Full-Stack E-Commerce Application
-- 💡 **Core Skills:** Java, JavaScript, React, Spring Boot, Node.js, Express.js
-- 🗄️ **Databases:** MySQL, MongoDB
+- 💡 **Core Skills:** Java, HTML5,CSS3,JavaScript, React,Hibernate, Spring, Spring Boot, Node.js, Express.js
+- 🗄️ **Databases:** MySQL, MongoDB,RDBMS,JDBC
 - 🔐 **Interested In:** Full-Stack Development, Backend Development, and Software Engineering
 - 🎯 **Career Goal:** Start my career as a Software Developer
 - 🤝 **Open to:** Entry-level Software Developer opportunitiesl opportunities, internships, and collaborations
@@ -28,6 +28,7 @@ I'm a passionate developer interested in building responsive web applications, R
 [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
 
 ### ⚙️ Backend Development
