@@ -1,80 +1,121 @@
 # 👋 Hi, I'm Seetha Pavan Kalyan
 
-![Profile Views](https://komarev.com/ghpvc/?username=Seetha-Kalyan&color=blue&style=flat)
+### 💻 Aspiring Software Developer | Full-Stack Developer | B.Tech CSE Graduate
+
+I'm a passionate developer interested in building responsive web applications and scalable backend systems. I enjoy learning new technologies, solving problems, and turning ideas into practical applications.
+
+- 🔭 **Currently working on:** GenZ-Mart — Full-Stack E-Commerce Application
+- 🌱 **Currently learning:** Java, Spring Boot, REST APIs, Authentication, and DSA
+- 💡 **Interests:** Full-Stack Development, Backend Development, and Web Technologies
+- 🎯 **Career goal:** Start my career as a Software Developer
+- 🤝 **Open to:** Entry-level opportunities, internships, and collaborations
 
 ---
 
-## 🚀 SECTION C: TECH STACK
-### Programming
-![Java](https://img.shields.io/badge/Java-F7DF1E?style=for-the-badge&logo=javat&logoColor=red)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/sql-F7DF1E?style=for-the-badge&logo=sql&logoColor=black)
+## 🛠️ Tech Stack
 
+### 💻 Programming Languages
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=FFD62E)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.w3schools.com/sql/)
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-[![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)](https://hibernate.org/)
+### 🎨 Frontend Development
 
-[![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)](https://spring.io/)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
 
+### ⚙️ Backend Development
+
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Spring Framework](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)](https://spring.io/projects/spring-framework)
 [![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+[![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)](https://hibernate.org/)
+[![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Web/HTTP)
 
-### Databases Technologies 
-![My_SQL](https://img.shields.io/badge/My_sql-F7DF1E?style=for-the-badge&logo=my_sql&logoColor=blue)
-![Mongodb](https://img.shields.io/badge/Mongodb-F7DF1E?style=for-the-badge&logo=Mongodb&logoColor=black)
+### 🗄️ Database Technologies
 
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
 
----
+### 🔧 Tools & Platforms
 
-## 🌐 SECTION D: SOCIAL MEDIA LINKS
-
-[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@YOUR_MEDIUM_USERNAME)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Seetha-Kalyan)
+[![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://www.postman.com/)
+[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
+[![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)](https://www.jetbrains.com/idea/)
 
 ---
 
-## 📊 SECTION E: GITHUB STATS
+## 🚀 Featured Project
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Seetha-Kalyan&show_icons=true&theme=tokyonight)
+### 🛍️ GenZ-Mart — Full-Stack E-Commerce Application
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Seetha-Kalyan&theme=tokyonight)
+A full-stack e-commerce application built using React and Spring Boot, with a focus on frontend development, REST APIs, authentication, and database integration.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Seetha-Kalyan&layout=compact&theme=tokyonight)
+**Key Features**
 
----
+- 🛒 Product browsing and shopping cart functionality
+- 🔐 User registration and login using Spring Security
+- 👤 Role-based access for customers and administrators
+- 📦 Order management and checkout workflow
+- 🔗 REST API integration between frontend and backend
+- 🗄️ MySQL database integration using JPA and Hibernate
 
-## 🏆 SECTION F: GITHUB TROPHIES
+**Tech Stack:** React, JavaScript, Java, Spring Boot, Spring Security, Hibernate, MySQL, and REST APIs.
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Seetha-Kalyan&theme=darkhub&margin-w=15&margin-h=15)
-
----
-
-## 👀 SECTION G: VISITOR COUNTER
-
-![Profile Views](https://komarev.com/ghpvc/?username=Seetha-Kalyan&color=blue&style=flat)
-
----
-
-## 🤝 SECTION H: FOOTER
-
-### Let's Connect
-[![Medium](https://img.shields.io/badge/Medium-black?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@YOUR_MEDIUM_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME)
+🔗 **[Explore My GitHub Repositories](https://github.com/Seetha-Kalyan?tab=repositories)**
 
 ---
 
-💼 *Crafted with passion and professionalism. Always open to collaboration and new opportunities.*
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Seetha-Kalyan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Seetha-Kalyan&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Seetha-Kalyan&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Programming Languages" />
+</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Seetha-Kalyan&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Profile Trophies" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/pavan-kalyan-seetha-76bb97322/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Seetha-Kalyan">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+---
+
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Seetha-Kalyan&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
+
+---
+
+<p align="center">
+  <i>"Build. Learn. Improve. Repeat."</i>
+  <br/><br/>
+  💼 Always learning and looking forward to building impactful software.
+</p>
