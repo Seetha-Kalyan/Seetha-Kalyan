@@ -1,14 +1,16 @@
 # 👋 Hi, I'm Seetha Pavan Kalyan
 
-### 💻 Aspiring Software Developer | Full-Stack Developer | B.Tech CSE Graduate
+### 💻 Software Developer | Full-Stack Developer | B.Tech CSE Graduate
 
-I'm a passionate developer interested in building responsive web applications and scalable backend systems. I enjoy learning new technologies, solving problems, and turning ideas into practical applications.
+I'm a passionate developer interested in building responsive web applications, REST APIs, and scalable backend systems. I enjoy learning new technologies, solving problems, and turning ideas into practical applications.
 
-- 🔭 **Currently working on:** GenZ-Mart — Full-Stack E-Commerce Application
-- 🌱 **Currently learning:** Java, Spring Boot, REST APIs, Authentication, and DSA
-- 💡 **Interests:** Full-Stack Development, Backend Development, and Web Technologies
-- 🎯 **Career goal:** Start my career as a Software Developer
-- 🤝 **Open to:** Entry-level opportunities, internships, and collaborations
+- 🎓 **B.Tech:** Computer Science & Engineering
+- 🚀 **Completed Project:** GenZ-Mart — Full-Stack E-Commerce Application
+- 💡 **Core Skills:** Java, JavaScript, React, Spring Boot, Node.js, Express.js
+- 🗄️ **Databases:** MySQL, MongoDB
+- 🔐 **Interested In:** Full-Stack Development, Backend Development, and Software Engineering
+- 🎯 **Career Goal:** Start my career as a Software Developer
+- 🤝 **Open to:** Entry-level Software Developer opportunitiesl opportunities, internships, and collaborations
 
 ---
 
@@ -53,26 +55,39 @@ I'm a passionate developer interested in building responsive web applications an
 
 ---
 
+---
+
 ## 🚀 Featured Project
 
 ### 🛍️ GenZ-Mart — Full-Stack E-Commerce Application
 
-A full-stack e-commerce application built using React and Spring Boot, with a focus on frontend development, REST APIs, authentication, and database integration.
+A completed full-stack e-commerce application developed using React and Spring Boot, featuring product management, authentication, shopping cart functionality, and order processing.
 
-**Key Features**
+### ✨ Key Features
 
-- 🛒 Product browsing and shopping cart functionality
-- 🔐 User registration and login using Spring Security
-- 👤 Role-based access for customers and administrators
-- 📦 Order management and checkout workflow
-- 🔗 REST API integration between frontend and backend
-- 🗄️ MySQL database integration using JPA and Hibernate
+- 🛍️ Product browsing and product management
+- 🔎 Product filtering by category and brand
+- 🛒 Shopping cart functionality
+- 🔐 User registration and login
+- 🔑 Secure authentication using Spring Security
+- 👤 Role-based access for Customers and Admins
+- 📦 Order creation and order management
+- 💳 Payment status management
+- 📍 Shipping address management
+- 🔗 REST API integration
+- 🗄️ MySQL database integration using JPA/Hibernate
 
-**Tech Stack:** React, JavaScript, Java, Spring Boot, Spring Security, Hibernate, MySQL, and REST APIs.
+### 🛠️ Technologies Used
 
-🔗 **[Explore My GitHub Repositories](https://github.com/Seetha-Kalyan?tab=repositories)**
+**Frontend:** React, JavaScript, HTML5, CSS3, Bootstrap, Vite
 
----
+**Backend:** Java, Spring Boot, Spring Security, Hibernate, REST APIs
+
+**Database:** MySQL
+
+**Tools:** Git, GitHub, Postman, VS Code, IntelliJ IDEA
+
+🔗 **[View GenZ-Mart Repository](YOUR_GENZMART_REPOSITORY_LINK)**
 
 ## 📊 GitHub Statistics
 
